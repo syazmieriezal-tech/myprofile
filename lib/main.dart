@@ -32,7 +32,7 @@ class ProfilePage extends StatelessWidget {
           child: Column(
             children: [
 
-              // TOP HEADER
+              
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.symmetric(vertical: 40),
@@ -133,7 +133,7 @@ class ProfilePage extends StatelessWidget {
                       // EMAIL
                       contactItem(
                         Icons.email,
-                        'syazmie@gmail.com',
+                        'syazmieriezal@gmail.com',
                       ),
 
                       const SizedBox(height: 15),
@@ -141,7 +141,7 @@ class ProfilePage extends StatelessWidget {
                       // PHONE
                       contactItem(
                         Icons.phone,
-                        '+60 12-3456789',
+                        '+60 116321395',
                       ),
 
                       const SizedBox(height: 15),
@@ -190,7 +190,7 @@ class ProfilePage extends StatelessWidget {
                       SizedBox(height: 15),
 
                       Text(
-                        '"Dream big, code bigger."',
+                        '"Good things take time."',
                         style: TextStyle(
                           fontSize: 18,
                           fontStyle: FontStyle.italic,
@@ -201,9 +201,7 @@ class ProfilePage extends StatelessWidget {
                       SizedBox(height: 15),
 
                       Text(
-                        'I am a beginner Flutter developer who loves '
-                        'creating beautiful mobile applications and '
-                        'learning new technologies every day.',
+                        'dream big, work hard, stay humble, and never stop believing in yourself!',
                         style: TextStyle(
                           fontSize: 16,
                           height: 1.5,
